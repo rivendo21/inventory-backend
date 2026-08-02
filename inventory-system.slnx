@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Inventory-application/Inventory-application.csproj" Id="b59e0e4f-dd97-403b-9467-a194eafcb31e" />
+  <Project Path="Inventory-domain/Inventory-domain.csproj" Id="27991c4f-97e8-4194-b32e-ec790175cd53" />
+  <Project Path="Inventory.API/Inventory.API.csproj" Id="8d968347-531d-41c1-8c15-aa86a9e718ee" />
+  <Project Path="Inventory.Infrastructure/Inventory.Infrastructure.csproj" Id="6243e1e8-af1d-4502-ad84-672a6b248150" />
+</Solution>

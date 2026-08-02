@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdel\\source\\repos\\inventory-system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B59E0E4F-DD97-403B-9467-A194EAFCB31E}|Inventory-application\\Inventory-application.csproj|c:\\users\\abdel\\source\\repos\\inventory-system\\inventory-application\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B59E0E4F-DD97-403B-9467-A194EAFCB31E}|Inventory-application\\Inventory-application.csproj|solutionrelative:inventory-application\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\abdel\\source\\repos\\inventory-system\\Inventory-application\\DTO\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "Inventory-application\\DTO\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\abdel\\source\\repos\\inventory-system\\Inventory-application\\DTO\\ProductDTO.cs",
+              "RelativeToolTip": "Inventory-application\\DTO\\ProductDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T18:42:39.208Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
